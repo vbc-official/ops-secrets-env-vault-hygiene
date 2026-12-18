@@ -1,0 +1,17 @@
+{
+  "name": "ops-secrets-env-vault-hygiene",
+  "displayName": "Quản lý khóa bí mật, biến môi trường .env và xoay vòng API Key an toàn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-secrets-env-vault-hygiene",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản lý khóa bí mật, biến môi trường .env và xoay vòng API Key an toàn - quy trình quản lý bí mật (Secrets Management) chuẩn mực: loại bỏ khóa bí mật | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-secrets-env-vault-hygiene cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-secrets-env-vault-hygiene"
+  ]
+}
